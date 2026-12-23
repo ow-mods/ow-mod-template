@@ -57,7 +57,16 @@ Defaults to `false`.
 
 Puts the license, github workflow, and gitignore files in the project folder. Meant for use with the `Place solution and project in same directory` option.
 
-Defaults to `true`.
+Defaults to `false`.
+
+### Provide API (providesAPI)
+
+Whether to add API to this mod that other mod creators can use:
+
+- Adds an API interface and implementation
+- Adds a GetApi override to provide said API implementation
+
+Defaults to `false`.
 
 ## Adding The Workflow To Existing Projects
 

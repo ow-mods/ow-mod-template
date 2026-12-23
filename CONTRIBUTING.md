@@ -33,6 +33,7 @@ This holds the configuration for the template, here's where you'll go to update 
 - `$owmlVersion$` The current OWML version
 - `$gameLibsVersion$`: The current game libs version
 - `usesNH`: Whether the user wants to add New Horizons to the project
+- `providesAPI`: Whether the user wants to provide an API for other devs to use
 
 ### templates/OuterWildsModTemplate/parent-stuff
 
@@ -45,6 +46,10 @@ This contains stuff that needs to be copied to the same folder as the project (i
 ### templates/OuterWildsModTemplate/nh-stuff
 
 Everything in this folder is only copied if `usesNH` is true.
+
+### templates/OuterWildsModTemplate/api-stuff
+
+This contains the optional mod API interface and implementation. It is only copied when `providesAPI` is true.
 
 ### templates/OuterWildsModTemplate/.github/workflows/release.yml
 

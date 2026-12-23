@@ -40,10 +40,17 @@ public class $safeprojectname$ : ModBehaviour
 #if( usesNH )
 		// NH bodies are not necessarily ready when the game's scene finishes loading.
 		NewHorizons.GetStarSystemLoadedEvent().AddListener(OnStarSystemLoaded);
-#endif
 
+#endif
 	}
 
+#if( providesAPI )
+	public override object GetApi()
+	{
+		return new $safeprojectname$Api();
+	}
+
+#endif
 #if( usesNH )
 	// Avoid using OnCompleteSceneLoad for anything that depends on New Horizons
 	// bodies, as they may not be loaded yet. Use OnStarSystemLoaded instead.

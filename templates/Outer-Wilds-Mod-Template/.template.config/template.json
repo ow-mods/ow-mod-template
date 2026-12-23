@@ -24,6 +24,7 @@
         "**/*.csproj.user"
       ],
       "exclude": [
+        "api-stuff/**",
         "nh-stuff/**",
         "parent-stuff/**",
         "no-parent-stuff/**",
@@ -72,6 +73,18 @@
           ]
         }
       ]
+    },
+    {
+      "source": "./api-stuff/",
+      "target": "./",
+      "modifiers": [
+        {
+          "condition": "(!providesAPI)",
+          "exclude": [
+            "**"
+          ]
+        }
+      ]
     }
   ],
   "preferNameDirectory": true,
@@ -103,6 +116,13 @@
       "displayName": "Use New Horizons",
       "datatype": "bool",
       "description": "Adds the New Horizons API automatically and calls LoadConfigs in Start",
+      "defaultValue": "false"
+    },
+    "providesAPI": {
+      "type": "parameter",
+      "displayName": "Provide a mod API",
+      "datatype": "bool",
+      "description": "Adds an API interface, implementation, and GetApi override.",
       "defaultValue": "false"
     },
     "noParentStuff": {
