@@ -2,6 +2,7 @@
   "$schema": "https://json.schemastore.org/template#",
   "author": "Bwc9876",
   "classifications": [
+    "Mod",
     "Library"
   ],
   "name": "Outer Wilds Mod",
@@ -115,7 +116,7 @@
       "type": "generated",
       "generator": "constant",
       "parameters": {
-        "value": "2.15.1"
+        "value": "2.16.4"
       },
       "replaces": "$owmlVersion$"
     },
@@ -123,7 +124,7 @@
       "type": "generated",
       "generator": "constant",
       "parameters": {
-        "value": "1.1.15.1018"
+        "value": "1.1.16.1372"
       },
       "replaces": "$gameLibsVersion$"
     },
@@ -135,11 +136,11 @@
     }
   },
   "forms": {
-      "RemoveSpaces": {
-        "identifier": "replace",
-	"pattern": "(\\s)",
-	"replacement": ""
-      }
+    "RemoveSpaces": {
+      "identifier": "replace",
+      "pattern": "(\\s)",
+      "replacement": ""
+    }
   },
   "postActions": [
     {
